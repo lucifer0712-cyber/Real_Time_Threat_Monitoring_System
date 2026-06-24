@@ -1,0 +1,64 @@
+2025-08-23 14:16:04 - Packet Sniffer started
+2025-08-28 11:29:42 - Packet Sniffer started
+2025-08-28 11:29:42 - Available Network Interfaces:
+2025-08-28 11:29:53 - Starting packet sniffer on interface: Wi-Fi
+2025-08-28 11:30:54 - Packet Sniffer stopped
+2025-08-28 12:08:00 - Packet Sniffer started
+2025-08-28 12:08:00 - Available Network Interfaces:
+2025-08-28 12:08:14 - Starting packet sniffer on interface: Wi-Fi
+2025-08-28 12:12:21 - Packet Sniffer stopped
+2025-08-29 17:30:52 - Packet Sniffer started
+2025-08-29 17:30:52 - Available Network Interfaces:
+2025-08-29 17:31:02 - Starting packet sniffer on interface: Wi-Fi
+2025-08-29 17:31:46 - Packet Sniffer stopped
+2025-08-29 17:36:58 - Packet Sniffer started
+2025-08-29 17:36:58 - Available Network Interfaces:
+2025-08-29 17:37:11 - Starting packet sniffer on interface: Wi-Fi
+2025-08-29 17:37:13 - Packet Sniffer stopped
+2025-08-29 17:40:25 - Packet Sniffer started
+2025-08-29 17:40:25 - Available Network Interfaces:
+2025-08-29 17:40:32 - Starting packet sniffer on interface: Wi-Fi
+2025-08-29 17:40:49 - Packet Sniffer stopped
+2025-09-12 13:04:55 - Packet Sniffer started
+2025-09-12 13:05:33 - Packet Sniffer started
+2025-09-12 13:05:33 - Available Network Interfaces:
+2025-09-12 13:05:45 - Starting packet sniffer on interface: Wi-Fi
+2025-09-12 13:05:58 - Packet Sniffer stopped
+2025-09-12 13:06:08 - Packet Sniffer started
+2025-09-12 13:06:08 - Available Network Interfaces:
+2025-09-12 13:06:24 - Starting packet sniffer on interface: Wi-Fi
+2025-09-12 13:06:44 - Packet Sniffer stopped
+2025-09-12 13:08:15 - Packet Sniffer started
+2025-09-12 13:08:15 - Available Network Interfaces:
+2025-09-12 13:08:21 - Packet Sniffer stopped
+2025-09-12 13:12:09 - Packet Sniffer started
+2025-09-12 13:12:10 - Available Network Interfaces:
+2025-09-12 13:12:21 - Starting packet sniffer on interface: Wi-Fi
+2025-09-12 13:13:06 - Packet Sniffer stopped
+2025-09-12 13:13:12 - Packet Sniffer started
+2025-09-12 13:13:12 - Available Network Interfaces:
+2025-09-12 13:13:22 - Starting packet sniffer on interface: python -u "c:\Users\HP\Downloads\testproject\RTMS1\RTMS1\sniffing\dashboard.py"
+2025-09-12 13:13:22 - ERROR: Error opening adapter: The filename, directory name, or volume label syntax is incorrect.  (123)
+2025-09-12 13:13:22 - Packet Sniffer stopped
+2025-09-12 13:15:08 - Packet Sniffer started
+2025-09-12 13:15:08 - Available Network Interfaces:
+2025-09-12 13:15:18 - Starting packet sniffer on interface: Wi-Fi
+2025-09-12 13:16:46 - Packet Sniffer stopped
+2025-09-12 13:27:29 - Packet Sniffer started
+2025-09-12 13:27:29 - Available Network Interfaces:
+2025-09-12 13:27:30 - Packet Sniffer started
+2025-09-12 13:27:30 - Available Network Interfaces:
+2025-09-12 13:27:43 - Starting packet sniffer on interface: Wi-Fi
+2025-09-12 13:30:17 - Packet Sniffer stopped
+2025-09-12 13:33:28 - Packet Sniffer started
+2025-09-12 13:33:28 - Available Network Interfaces:
+2025-09-12 13:33:29 - Packet Sniffer started
+2025-09-12 13:33:29 - Available Network Interfaces:
+2025-09-12 13:33:41 - Starting packet sniffer on interface: Wi-Fi
+2025-09-12 13:34:24 - Packet Sniffer stopped
+2025-09-12 13:44:03 - Packet Sniffer started
+2025-09-12 13:44:03 - Available Network Interfaces:
+2025-09-12 13:44:03 - Packet Sniffer started
+2025-09-12 13:44:03 - Available Network Interfaces:
+2025-09-12 13:49:04 - Packet Sniffer started
+2025-09-12 13:49:04 - Available Network Interfaces:

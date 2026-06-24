@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>RTMS Dashboard</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body style="font-family: Arial; margin: 30px;">
+  <h1>🚨 Real-Time Threat Monitoring Dashboard</h1>
+
+  <div style="display:flex; gap:40px;">
+    <div>
+      <canvas id="packetsChart" width="200" height="200"></canvas>
+    </div>
+    <div>
+      <canvas id="failedLoginsChart" width="200" height="200"></canvas>
+    </div>
+  </div>
+
+  <h2>📂 Recent Alerts</h2>
+  <ul id="alerts"></ul>
+
+  <script>
+    async function fetchData() {
+      const res = await fetch("/data");
+      const data = await res.json();
+
+      packetsChart.data.datasets[0].data = [data.packets, data.threats];
+      packetsChart.update();
+
+      failedLoginsChart.data.datasets[0].data = [data.failed_logins, data.packets];
+      failedLoginsChart.update();
+
+      const alertsList = document.getElementById("alerts");
+      alertsList.innerHTML = "";
+      data.alerts.forEach(a => {
+        let li = document.createElement("li");
+        li.textContent = a;
+        alertsList.appendChild(li);
+      });
+    }
+
+    const packetsChart = new Chart(document.getElementById("packetsChart"), {
+      type: "doughnut",
+      data: {
+        labels: ["Total Packets", "Suspicious Threats"],
+        datasets: [{ data: [0,0], backgroundColor: ["#36A2EB", "#FF6384"] }]
+      }
+    });
+
+    const failedLoginsChart = new Chart(document.getElementById("failedLoginsChart"), {
+      type: "bar",
+      data: {
+        labels: ["Failed Logins", "Total Packets"],
+        datasets: [{ data: [0,0], backgroundColor: ["#FFCE56", "#4BC0C0"] }]
+      }
+    });
+
+    setInterval(fetchData, 3000); // Update every 3 seconds
+    fetchData();
+  </script>
+</body>
+</html>
