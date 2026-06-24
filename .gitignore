@@ -1,0 +1,30 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Log files
+*.log
+
+# Virtual environments
+venv/
+env/
+
+# IDE files
+.vscode/
+.idea/
+
+# Wheel files
+*.whl
+
+# Generated monitoring files
+blocked_ips.txt
+packet_logs.txt
+system_alerts.txt
+threat_alerts.txt
+wifi_security.log
+sniffer_status.log
+detector_status.log
+ip_blocker.log

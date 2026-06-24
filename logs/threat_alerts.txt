@@ -1,2 +1,0 @@
-[ALERT] Suspicious IP 8.8.8.8 detected using TCP. From Source 192.168.1.10
-[ALERT] Suspicious IP 8.8.8.8 detected using TCP. From Source 192.168.1.10
